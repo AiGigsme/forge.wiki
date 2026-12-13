@@ -4,7 +4,7 @@
 
 Download the latest release from https://github.com/AiGigsme/forge/releases and verify it against `SHA256SUMS.txt`:
 
-- **macOS:** unzip, open `Forge.app`. First launch may show a Gatekeeper warning (ad-hoc signed, not yet notarized) — right-click the app → Open, or run `xattr -dr com.apple.quarantine /Applications/Forge.app` once.
+- **macOS:** unzip, open `Forge.app`. Release builds signed locally are notarized (Developer ID + stapled ticket) and open silently; CI-built assets are ad-hoc signed and may show a Gatekeeper warning on first launch — right-click the app → Open, or run `xattr -dr com.apple.quarantine /Applications/Forge.app` once. To build a notarized copy yourself: `NOTARIZE=1 NOTARY_PROFILE=<profile> ./scripts/make_app.sh --zip`.
 - **Linux:** extract `forge-linux-x86_64.tar.gz`, run `./forge`. Needs GTK/Wayland or X11 runtime libraries.
 - **Windows:** extract `forge-windows-x86_64.zip`, run `forge.exe`. SmartScreen may warn (unsigned) — More info → Run anyway.
 
