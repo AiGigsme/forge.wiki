@@ -20,8 +20,7 @@ Forge is a **local-first, native Rust AI code editor** (egui/eframe + wgpu): a r
 ## Project links
 
 - Repository: https://github.com/AiGigsme/forge
-NaN
+- Releases: https://github.com/AiGigsme/forge/releases
 - License: MIT (see LICENSE in the repo)
 
 _In-repo docs: `docs/ARCHITECTURE.md`, `docs/RELEASE_READINESS.md`, `docs/CURSOR_ROI_BLUEPRINT.md`, `docs/ANALYZER_WIZARD.md`, `docs/SESSION_HANDOFF.md`._
-Welcome to the forge wiki!
