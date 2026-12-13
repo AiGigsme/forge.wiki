@@ -7,6 +7,7 @@ Forge is a **local-first, native Rust AI code editor** (egui/eframe + wgpu): a r
 - [Getting Started](Getting-Started) — install, build from source, first launch, and the trust prompt
 - [Security Model](Security-Model) — trust gate, agent invariants, save-conflict and draft recovery
 - [Architecture](Architecture) — module map and how the pieces fit
+- [Troubleshooting](Troubleshooting) — Ollama/LSP/trust-mode/BYOK/ghost-text fixes
 
 ## Highlights
 
